@@ -1,0 +1,5 @@
+file,total_lines,commented_lines,percent
+benchmark.cpp,83,26,31.3
+selftest.cpp,81,28,34.6
+shopping.cpp,17,10,58.8
+shopping.h,110,50,45.5

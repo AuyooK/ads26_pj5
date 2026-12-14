@@ -1,0 +1,5 @@
+Fixed cases: 9 passed
+Random cases: 12000 passed (seed 20261214)
+Exhaustive two-item cases: 4464 passed
+Large boundary cases: 3 passed (the last extends the stated budget)
+All 16476 tests passed

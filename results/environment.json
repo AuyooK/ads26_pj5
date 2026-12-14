@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14T17:34:06+08:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+  "compiler": "g++ (x86_64-win32-seh-rev0, Built by MinGW-Builds project) 15.2.0",
+  "flags": [
+    "-O2",
+    "-std=c++11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic"
+  ],
+  "repetitions": 5,
+  "timing": "Median of five runs; includes input-vector copies, sorting, allocation, and solving; excludes file input and output.",
+  "sources": {
+    "benchmark.cpp": "5a11840b2a11f3f0a70cb9f1ef668641648a5e9e7d0d5847d18c084307920795",
+    "selftest.cpp": "4e9d98b8a3aefe1447ffa685366a13e6459687c14cd43a132551b4bc3f120704",
+    "shopping.cpp": "ce86934e715468ba8e8aea5c901bdfbcdd8e2a1c9d99e85505d06b726e22a5a9",
+    "shopping.h": "adbaefa89dda5a6f41cdd0d11a1886130fb809b0b95d3b791a82cde932e77e40"
+  }
+}
